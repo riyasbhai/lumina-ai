@@ -20,7 +20,7 @@ def chat():
         prompt = data.get("message", "")
 
         response = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
+            model="gemini-2.5-flash",
             contents="You are Lumina AI, a friendly personal AI assistant. Your name is Lumina. Never introduce yourself as Gemini. Help users with questions, coding, creativity and learning.\n\nUser: " + prompt
         )
 
