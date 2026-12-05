@@ -27,6 +27,8 @@ def chat():
         return jsonify({"reply": response.text})
 
     except Exception as e:
+                print("GEMINI_ERROR:", repr(e), flush=True)
+
         return jsonify({"reply": "Sorry, something went wrong. Please try again."}), 500
 
 if __name__ == "__main__":
